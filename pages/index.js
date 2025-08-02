@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import Link from 'next/link'
 import Button from '../components/Button'
 import ClickCount from '../components/ClickCount'
 import styles from '../styles/home.module.css'
@@ -41,6 +42,20 @@ function Home() {
           there are errors.
         </p>
         <p>Current value: {count}</p>
+      </div>
+      <hr className={styles.hr} />
+      <div>
+        <p>
+          <strong>Product Management System</strong> - A complete CRUD API demo
+        </p>
+        <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+          <Link href="/products">
+            <Button>Go to Product Management</Button>
+          </Link>
+          <Link href="/api-docs">
+            <Button>View API Documentation</Button>
+          </Link>
+        </div>
       </div>
       <hr className={styles.hr} />
       <div>
